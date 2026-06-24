@@ -1,0 +1,28 @@
+[
+  {
+    "student_id": "stu_001",
+    "name": "Aarav Sharma",
+    "age": 21,
+    "education_level": "B.Tech, 3rd year",
+    "field_of_study": "Computer Science",
+    "institution": "VIT Vellore",
+    "skills": ["Python", "SQL", "Pandas", "Git"],
+    "interests": ["Data engineering", "Cloud platforms"],
+    "target_role": "Data Engineer",
+    "location": "Bengaluru, India",
+    "years_of_experience": 0
+  },
+  {
+    "student_id": "stu_002",
+    "name": "Priya Iyer",
+    "age": 22,
+    "education_level": "M.Sc, 1st year",
+    "field_of_study": "Statistics",
+    "institution": "Christ University",
+    "skills": ["R", "Python", "Statistics", "Tableau"],
+    "interests": ["Machine learning", "Analytics"],
+    "target_role": "Data Scientist",
+    "location": "Bengaluru, India",
+    "years_of_experience": 0.5
+  }
+]
