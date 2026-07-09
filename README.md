@@ -1,4 +1,4 @@
-# CareerCompass
+# Heydu Career Chat
 
 A career-guidance chatbot for university students in India. Students ask
 open-ended questions in natural language; the system optimizes the raw
